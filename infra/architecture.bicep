@@ -11,7 +11,7 @@ param vmAdminUsername string
 param vmAdminPassword string
 
 @description('The size of the VM')
-param vmSize string = 'Standard_D2_v3'
+param vmSize string = 'Standard_D2s_v6'
 param storageAccounts_storageaccountdemoplink_name string 
 
 @description('Location for all resources.')
@@ -423,3 +423,4 @@ resource vmConsumer 'Microsoft.Compute/virtualMachines@2021-11-01' = {
     }
   }
 }
+
